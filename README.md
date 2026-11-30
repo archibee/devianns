@@ -1,6 +1,6 @@
 ### Dahlia Clip
 
-> Hello! I'm a user who is a fan of Virtual and Clip-Content
+> Hello! I'm a user who likes Virtual and Clip Content
 
 ### Links
 
