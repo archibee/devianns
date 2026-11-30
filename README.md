@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/달리아 클립-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
 </a>
 <a href="https://x.com/dahlia_clip" target="_blank">
-  <img src="https://img.shields.io/badge/DAHLIA💫-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  <img src="https://img.shields.io/badge/dahlia-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
 </a>
 
 <br>
