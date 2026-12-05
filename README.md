@@ -1,6 +1,7 @@
 ### Dahlia Clip
 
-> Hello! I'm a user who likes Virtual and Clip Content
+> Hello! Fan of virtual & clip content.
+> Also occasionally posting screenshots and stories from games I play!
 
 ### Links
 
