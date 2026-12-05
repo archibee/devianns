@@ -1,7 +1,7 @@
 ### Dahlia Clip
 
 > Hello! Fan of virtual & clip content.
-> Also occasionally posting screenshots and stories from games I play!
+> Occasionally posting screenshots and stories from games I play!
 
 ### Links
 
